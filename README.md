@@ -1,30 +1,37 @@
-# Loan Approval Prediction System
+# 🏦 AI Loan Approval Prediction System
 
-This project predicts whether a loan application will be approved or not using Machine Learning.
+A Python-based **Machine Learning Loan Approval Prediction System** with a modern Tkinter GUI and multi-user registration.
 
 ## Features
-- Loan Approval Prediction
-- Credit Score Analysis
-- Income Analysis
-- Age and Loan Amount Input
-- Machine Learning Model
-- User Friendly Interface
 
-## Technologies Used
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Tkinter
-- Matplotlib
+* User Registration & Login
+* Secure Password Storage
+* Personal Dashboard
+* Loan Approval Prediction
+* Machine Learning Model
+* Prediction History
+* Personal Analytics
+* Data Visualization
+* SQLite Database
 
-## How to Run
+## Technologies
 
-1. Clone the repository
-2. Install required libraries:
-   pip install -r requirements.txt
-3. Run the main file:
-   python main.py
+* Python
+* Tkinter
+* Pandas
+* NumPy
+* Scikit-learn
+* Matplotlib
+* SQLite
+* Joblib
 
-## Author
-Prashant
+## Run Project
+
+```bash
+pip install -r requirements.txt
+python main.py
+```
+
+## Disclaimer
+
+This project is for **educational purposes only** and does not provide actual banking or financial approval decisions.
